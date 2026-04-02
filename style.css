@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: #fff;
+    margin: 0;
+    padding: 15px;
+    max-width: 480px;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #bb9143;
+    padding-bottom: 10px;
+}
+
+h1 {
+    color: #bb9143;
+    font-size: 20px;
+}
+
+/* LOGO */
+.logo {
+    width: 55px;
+    height: auto;
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+nav button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    background: #1a1a1a;
+    color: #bb9143;
+    border: 1px solid #bb9143;
+    font-size: 12px;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: none;
+    background: #111;
+    color: white;
+}
+
+/* BOTONES */
+button {
+    margin-top: 8px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #bb9143;
+    color: black;
+    font-weight: bold;
+}
+
+/* CARDS */
+.card {
+    background: #111;
+    border: 1px solid #bb9143;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* SECCIONES */
+.seccion {
+    margin-top: 20px;
+}
+
+.oculto {
+    display: none;
+}

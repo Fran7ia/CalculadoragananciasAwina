@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de ganancias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Calculadora de ganancias</h1>
+    <img src="logo.png" class="logo">
+</header>
+
+<nav>
+    <button onclick="mostrarSeccion('productos')">Productos</button>
+    <button onclick="mostrarSeccion('editarInventario')">Actualizar</button>
+    <button onclick="mostrarSeccion('gastos')">Gastos</button>
+    <button onclick="mostrarSeccion('ensalada')">Ensalada</button>
+    <button onclick="mostrarSeccion('ventas')">Ventas</button>
+    <button onclick="mostrarSeccion('historial')">Historial</button>
+    <button onclick="mostrarSeccion('ganancias')">Ganancias</button>
+</nav>
+
+<!-- INVENTARIO -->
+<div id="productos" class="seccion">
+    <h2>Agregar Producto</h2>
+
+    <input id="nombreP" placeholder="Nombre">
+    <input id="precioP" type="number" placeholder="Precio total">
+    <input id="cantidadP" type="number" placeholder="Cantidad (gramos)">
+
+    <button onclick="agregarProducto()">Agregar</button>
+
+    <div id="listaProductos"></div>
+</div>
+
+<!-- EDITAR INVENTARIO -->
+<div id="editarInventario" class="seccion oculto">
+    <h2>Actualizar Inventario</h2>
+    <div id="editarLista"></div>
+</div>
+
+<!-- GASTOS -->
+<div id="gastos" class="seccion oculto">
+    <h2>Gastos Extra</h2>
+
+    <input id="nombreG" placeholder="Nombre gasto">
+    <input id="valorG" type="number" placeholder="Valor">
+
+    <button onclick="agregarGasto()">Agregar</button>
+
+    <div id="listaGastos"></div>
+</div>
+
+<!-- ENSALADA -->
+<div id="ensalada" class="seccion oculto">
+    <h2>Crear Ensalada</h2>
+
+    <div id="productosParaEnsalada"></div>
+
+    <button onclick="calcularCostoEnsalada()">Calcular costo</button>
+
+    <h3>Costo: $<span id="costoEnsalada">0</span></h3>
+</div>
+
+<!-- VENTAS -->
+<div id="ventas" class="seccion oculto">
+    <h2>Ventas</h2>
+
+    <select id="precioVenta">
+        <option value="2.5">Sin proteína - $2.50</option>
+        <option value="4.5">Con proteína mensual - $4.50</option>
+        <option value="5">Con proteína normal - $5.00</option>
+    </select>
+
+    <button onclick="calcularGanancia()">Vender</button>
+
+    <h3>Ganancia: $<span id="gananciaFinal">0</span></h3>
+</div>
+
+<!-- HISTORIAL -->
+<div id="historial" class="seccion oculto">
+    <h2>Historial de ventas</h2>
+
+    <button onclick="borrarHistorial()">Borrar historial</button>
+
+    <div id="listaHistorial"></div>
+</div>
+
+<!-- GANANCIAS -->
+<div id="ganancias" class="seccion oculto">
+    <h2>Resumen de Ganancias</h2>
+
+    <div class="card">
+        Total ganado: $<span id="totalGanancias">0</span>
+    </div>
+
+    <div class="card">
+        Ventas realizadas: <span id="totalVentas">0</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
